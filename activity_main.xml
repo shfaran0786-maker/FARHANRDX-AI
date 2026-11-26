@@ -1,0 +1,26 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center_horizontal"
+    android:padding="24dp" android:background="#101B35">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="FARHAN AI" android:textColor="#FFFFFF" android:textSize="30sp"
+        android:textStyle="bold" android:layout_marginTop="36dp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="YOUR PERSONAL VOICE ASSISTANT" android:textColor="#9BB6D8"
+        android:textSize="11sp" android:layout_marginTop="6dp"/>
+    <TextView android:id="@+id/status" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="السلام علیکم! میں Farhan AI ہوں۔"
+        android:textColor="#FFFFFF" android:textSize="18sp" android:gravity="center"
+        android:padding="24dp" android:layout_marginTop="42dp"/>
+    <Button android:id="@+id/listenButton" android:layout_width="190dp"
+        android:layout_height="190dp" android:text="🎙\nTAP TO TALK"
+        android:textSize="20sp" android:textStyle="bold" android:textColor="#FFFFFF"
+        android:backgroundTint="#168BFF"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="مثال: WhatsApp کھولو • Silent کرو • Camera کھولو"
+        android:textColor="#B9C9DD" android:textSize="14sp" android:gravity="center"
+        android:layout_marginTop="28dp"/>
+    <Button android:id="@+id/silentAccess" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Allow Silent Mode Access"
+        android:layout_marginTop="18dp"/>
+</LinearLayout>
